@@ -9,14 +9,51 @@
   font-style: normal;
 }
 body {
-  background-color: black;
+  min-height: 100vh;
+  background-color: #08090d;
+  background-image:
+    radial-gradient(
+      ellipse at 18% 44%,
+      rgba(116, 65, 255, 0.13),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 84% 73%,
+      rgba(24, 208, 190, 0.1),
+      transparent 35%
+    );
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
+
 h1,
+h2,
+h3,
 h4,
+h5,
+h6,
 p,
 a {
   color: white;
   text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
 }
 .btn {
   padding: 12px 32px;

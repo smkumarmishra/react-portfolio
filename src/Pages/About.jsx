@@ -4,17 +4,16 @@ import Footer from "../Components/Footer/Footer";
 import HeroImg from "../Components/Hero/HeroImg";
 import AboutContent from "../Components/AboutContent/AboutContent";
 
-const About = () => {
+const About = ({ embedded = false }) => {
   return (
     <div>
-      <Navbar />
+      {!embedded && <Navbar />}
       <HeroImg
         heading="About."
-        paraText="I'm a friendly full stack web developer...!"
-          buttonText="Back To Home"
+        paraText="I'm a full-stack MERN developer focused on responsive, user-friendly experiences."
       />
       <AboutContent />
-      <Footer />
+      {!embedded && <Footer />}
     </div>
   );
 };

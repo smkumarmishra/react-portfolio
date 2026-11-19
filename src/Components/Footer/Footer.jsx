@@ -93,7 +93,7 @@ const Footer = () => {
           </div>
         </div>
       </div>
-      <center style={{ color: "white" }}>Project is underProcess </center>
+      {/* <center style={{ color: "white" }}>Project is underProcess </center> */}
     </div>
   );
 };

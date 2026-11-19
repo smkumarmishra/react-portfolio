@@ -8,10 +8,10 @@ const AboutContent = () => {
   return (
     <div className="about">
       <div className="left">
-        <h1>Who Am I ?</h1>
+        <h1>Who Am I?</h1>
         <p>
-          I am fully passionate ReactJS frontend developer. I create responsive
-          secure website for my many clients..
+          I'm a React-focused developer passionate about building responsive,
+          user-friendly web experiences.
         </p>
         <Link to="/contact">
           <button className="btn" style={{marginTop:"20px"}}>Contact</button>

@@ -4,17 +4,16 @@ import Footer from "../Components/Footer/Footer";
 import HeroImg from "../Components/Hero/HeroImg";
 import SkillsCard from "../Components/SkillCard/SkillsCard";
 
-const Skills = () => {
+const Skills = ({ embedded = false }) => {
   return (
     <div>
-      <Navbar />
+      {!embedded && <Navbar />}
       <HeroImg
         heading="Skills."
-        paraText="List of skills, What i know ? "
-        buttonText="Back To Home"
+        paraText="Technologies and tools I use to build web applications."
       />
-      <SkillsCard />
-      <Footer />
+      <SkillsCard embedded={embedded} />
+      {!embedded && <Footer />}
     </div>
   );
 };

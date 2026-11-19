@@ -2,6 +2,12 @@ import React, { useEffect } from "react";
 import Navbar from "../Components/Navbar/Navbar";
 import Hero from "../Components/Hero/Hero";
 import Footer from "../Components/Footer/Footer";
+import About from "./About";
+import Project from "./Project";
+import Experiences from "./Experiences";
+import Skills from "./Skills";
+import Contact from "./Contact";
+import Testimonials from "./Testimonials";
 import { toast, ToastContainer } from "react-toastify";
 
 const Home = () => {
@@ -9,7 +15,7 @@ const Home = () => {
     const hasVisited = localStorage.getItem("visited");
 
     if (!hasVisited) {
-      // Pehli baar user aaya hai
+      // First time User come
       toast.info("! Welcome to my Portfolio !", {
         position: "top-center",
         autoClose: 3000,
@@ -26,10 +32,29 @@ const Home = () => {
   }, []); // only on first load
   return (
     <>
-      {/* Toast container render karna zaroori hai */}
       <ToastContainer />
       <Navbar />
-      <Hero />
+      <section id="home" className="home-section">
+        <Hero />
+      </section>
+      <section id="about" className="home-section">
+        <About embedded />
+      </section>
+      <section id="project" className="home-section">
+        <Project embedded />
+      </section>
+      <section id="experiences" className="home-section">
+        <Experiences embedded />
+      </section>
+      <section id="skills" className="home-section">
+        <Skills embedded />
+      </section>
+      <section id="testimonials" className="home-section">
+        <Testimonials embedded />
+      </section>
+      <section id="contact" className="home-section">
+        <Contact embedded />
+      </section>
       <Footer />
     </>
   );

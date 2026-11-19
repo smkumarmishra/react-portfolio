@@ -1,16 +1,35 @@
 .project-heading {
   text-align: center;
-  padding: 4rem 0 2rem 0;
+  padding: 0 20px 24px;
 }
+
+.project-carousel {
+  width: min(100%, 980px);
+  margin: 0 auto;
+}
+
 .project-container {
-  max-width: 1240px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-gap: 50px;
-  padding-bottom: 6rem;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 6px 3px 14px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
 }
+
+.project-container::-webkit-scrollbar {
+  display: none;
+}
+
+.project-container:focus-visible {
+  outline: 2px solid rgba(105, 230, 211, 0.8);
+  outline-offset: 4px;
+}
+
 .project-card {
+  min-width: 0;
+  flex: 0 0 100%;
   background-color: #1a1919;
   padding: 2rem 1.2rem;
   border-radius: 8px;
@@ -18,11 +37,14 @@
   display: flex;
   flex-direction: column;
   height: 100%;
+  scroll-snap-align: start;
 }
+
 .project-card img {
   width: 100%;
   height: 250px;
   border-radius: 10px;
+  object-fit: cover;
 }
 .project-title {
   color: white;
@@ -54,18 +76,59 @@
  
 }
 
-@media (max-width: 940px) {
-  .project-container {
-    max-width: 85%;
-    margin: auto;
-    grid-template-columns: repeat(2, 1fr);
+.project-carousel-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.project-carousel-button {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  cursor: pointer;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.project-carousel-button:hover {
+  border-color: rgba(105, 230, 211, 0.6);
+  background: rgba(105, 230, 211, 0.14);
+}
+
+.project-carousel-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.project-empty {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .project-heading {
+    padding: 0 16px 20px;
+  }
+
+  .project-card {
+    padding: 1.2rem 1rem;
+  }
+
+  .project-card img {
+    height: 200px;
   }
 }
 
-@media (max-width: 763px) {
-  .project-container {
-    max-width: 85%;
-    margin: auto;
-    grid-template-columns: 1fr;
+@media (prefers-reduced-motion: reduce) {
+  .project-carousel-button {
+    transition: none;
   }
 }

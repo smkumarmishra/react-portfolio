@@ -4,17 +4,16 @@ import Footer from "../Components/Footer/Footer";
 import HeroImg from "../Components/Hero/HeroImg";
 import ContactForm from "../Components/ContactForm/ContactForm";
 
-const Contact = (props) => {
+const Contact = ({ embedded = false }) => {
   return (
     <div>
-      <Navbar />
+      {!embedded && <Navbar />}
       <HeroImg
         heading="Contact."
-        paraText="Now Let's have to Connect with me..."
-        buttonText="Back To Home"
+        paraText="Have a project in mind? I would love to hear from you."
       />
-      <ContactForm />
-      <Footer />
+      <ContactForm embedded={embedded} />
+      {!embedded && <Footer />}
     </div>
   );
 };

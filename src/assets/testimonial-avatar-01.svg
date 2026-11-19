@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9177e8"/>
+      <stop offset="1" stop-color="#3b7f9e"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35456f"/>
+      <stop offset="1" stop-color="#202b4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="url(#background)"/>
+  <circle cx="128" cy="28" r="20" fill="#fff" opacity=".1"/>
+  <path d="M25 160c4-29 24-43 55-43s51 14 55 43" fill="url(#shirt)"/>
+  <path d="M65 108h30v27c-8 9-22 9-30 0z" fill="#bd8068"/>
+  <ellipse cx="80" cy="72" rx="36" ry="43" fill="#dfaa8b"/>
+  <path d="M44 70c-4-31 13-49 38-49 25 0 39 18 34 48-6-4-11-13-13-22-17 13-36 17-57 15z" fill="#302b36"/>
+  <path d="M52 91c9 12 18 17 28 17s19-5 28-17c-4 23-14 34-28 34S56 114 52 91" fill="#41303a"/>
+  <ellipse cx="67" cy="74" rx="3" ry="2.5" fill="#332b30"/>
+  <ellipse cx="93" cy="74" rx="3" ry="2.5" fill="#332b30"/>
+  <path d="M72 91c5 4 11 4 16 0" fill="none" stroke="#8f514d" stroke-linecap="round" stroke-width="2.5"/>
+</svg>

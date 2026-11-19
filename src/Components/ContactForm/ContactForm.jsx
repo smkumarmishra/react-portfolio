@@ -4,7 +4,7 @@ import emailjs from "@emailjs/browser";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
-const ContactForm = () => {
+const ContactForm = ({ embedded = false }) => {
   const form = useRef();
 
   const [charCount, setCharCount] = useState(1000); // total limit
@@ -96,7 +96,7 @@ const ContactForm = () => {
       </div>
 
       {/* Toast Container */}
-      <ToastContainer />
+      {!embedded && <ToastContainer />}
     </>
   );
 };

@@ -26,18 +26,20 @@
   align-items: center;
 }
 .navLists li {
-  padding-left: 30px;
+  padding-left: 20px;
   text-transform: uppercase;
   list-style: none;
 }
-.navList-child1 {
+.navLists a.active {
   text-decoration: underline 0.9px solid white;
   text-underline-offset: 8px;
 }
-.navLists li:hover {
+.navLists a:hover {
   text-decoration: underline 1px solid white;
-  transform: scale(1.09, 1.1);
   text-underline-offset: 8px;
+}
+.navLists li:hover {
+  transform: scale(1.09, 1.1);
 }
 .humburger {
   display: none;
@@ -76,6 +78,9 @@
 /* for logo */
 
 .logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-size: 2rem;
   font-weight: 700;
   background: linear-gradient(
@@ -94,6 +99,51 @@
   animation: gradientMove 1s infinite alternate;
   text-transform: capitalize;
 }
+
+.nav-logo-image {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  border: 2px solid rgba(255, 255, 255, 0.88);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  box-shadow:
+    0 0 0 3px rgba(90, 239, 90, 0.14),
+    0 3px 10px rgba(0, 0, 0, 0.45);
+}
+
+.nav-logo-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  line-height: 1;
+}
+
+@media (max-width: 763px) {
+  .header {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .logo {
+    gap: 8px;
+  }
+
+  .nav-logo-image {
+    width: 38px;
+    height: 38px;
+    flex-basis: 38px;
+  }
+
+  .logo-text-1 {
+    font-size: 26px;
+  }
+
+  .logo-text-2 {
+    font-size: 22px;
+  }
+}
+
 @keyframes gradientMove {
   0% {
     background-position: 0%;

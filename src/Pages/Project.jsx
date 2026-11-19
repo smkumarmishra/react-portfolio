@@ -6,7 +6,7 @@ import Work from "../Components/Workcard/Work";
 import Search from "../Components/Search/Search";
 import workcardData from "../Components/Workcard/WorkcardData.js";
 
-const Project = () => {
+const Project = ({ embedded = false }) => {
   const [filteredData, setFilteredData] = useState(workcardData);
 
   const handleSearch = (searchTerm) => {
@@ -22,17 +22,16 @@ const Project = () => {
 
   return (
     <div>
-      <Navbar />
+      {!embedded && <Navbar />}
       <HeroImg
         heading="Project."
-        paraText="Some of recent works"
-        buttonText="Back To Home"
+        paraText="Explore a selection of my recent web development projects."
       />
       {/* Pass search handler */}
       <Search onSearch={handleSearch} />
       {/* Show filtered projects */}
       <Work workcardData={filteredData} />
-      <Footer />
+      {!embedded && <Footer />}
     </div>
   );
 };

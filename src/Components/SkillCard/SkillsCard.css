@@ -1,78 +1,181 @@
-/*=============== SKILLS SECTION ===============*/
-.skill-container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
-  margin-top: 2rem;
+.skills {
+  margin: 8px auto 36px;
+  padding: 12px 24px 18px;
 }
 
-.icon-container {
-  background-color: #191f36;
-  padding: 1rem;
-  border-radius: 10px;
+.skills .heading-text {
+  margin-bottom: 14px;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
   text-align: center;
-  width: 450px;
-  height: 400px;
 }
 
-.icon-container i {
-  font-size: 10rem;
-  color: #00ffee;
+.skill-carousel {
+  width: min(100%, 1040px);
+  margin: 0 auto;
 }
 
-.icon-container p {
-  margin-top: 0.7rem;
-  font-weight: bold;
-  text-transform: capitalize;
-  font-size: 1.2rem;
-}
-.icon-container .text-diff {
-  height: 100%;
-  text-transform: none;
-  font-size: 18px;
-  width: 100%;
-}
-.icon-container .text-diff a {
-  color: #0056b3;
-  font-size: 15px;
-}
-
-/*   this is button style */
-.resume-section {
-  text-align: center;
+.skill-carousel-track {
   display: flex;
-  justify-content: center;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 6px 3px 14px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.skill-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.skill-carousel-track:focus-visible {
+  outline: 2px solid rgba(105, 230, 211, 0.8);
+  outline-offset: 4px;
+}
+
+.skill-card {
+  display: flex;
+  min-height: 112px;
+  flex: 0 0 calc((100% - 32px) / 3);
   align-items: center;
-  gap: 40px;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 16px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent 70%),
+    rgba(17, 19, 27, 0.88);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+  scroll-snap-align: start;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(105, 230, 211, 0.4);
+}
+
+.skill-card i {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  font-size: 1.8rem;
+}
+
+.skill-card h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 0.98rem;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.skill-carousel-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.skill-carousel-button {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  cursor: pointer;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease;
+}
+
+.skill-carousel-button:hover {
+  border-color: rgba(105, 230, 211, 0.6);
+  background: rgba(105, 230, 211, 0.14);
+}
+
+.skill-carousel-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.resume-section-wrap {
+  margin: 44px auto 64px;
+  padding: 0 24px;
+}
+
+.resume-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
 }
 
 .download-btn {
-  display: inline-block;
-  padding: 14px 28px;
-  background-color: #007bff;
-  color: white;
-  font-size: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  background: #007bff;
+  color: #fff;
+  font-size: 0.95rem;
   font-weight: 700;
-  border: none;
-  border-radius: 8px;
+  text-align: center;
   text-decoration: none;
   transition: background-color 0.3s ease;
+}
+
+.download-btn svg {
+  flex: 0 0 auto;
+  font-size: 1.1rem;
 }
 
 .download-btn:hover {
   background-color: #0056b3;
 }
 
-/*  new btn */
-@media screen and (max-width: 600px) {
-  .download-btn {
-    font-size: 16px;
-    padding: 12px 20px;
+@media (max-width: 760px) {
+  .skill-card {
+    flex-basis: calc((100% - 16px) / 2);
   }
+}
+
+@media (max-width: 520px) {
+  .skills {
+    padding: 20px 16px;
+  }
+
+  .skill-card {
+    min-height: 96px;
+    flex-basis: 100%;
+    padding: 16px;
+  }
+
   .resume-section {
-    display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 14px;
+  }
+
+  .download-btn {
+    width: min(100%, 260px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-card,
+  .skill-carousel-button,
+  .download-btn {
+    transition: none;
   }
 }

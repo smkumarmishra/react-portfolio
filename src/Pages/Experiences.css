@@ -4,7 +4,7 @@
 
 .exp-wrap {
   max-width: 980px;
-  margin: 42px auto 64px;
+  margin: 16px auto 48px;
   padding: 0 20px;
 }
 
@@ -27,7 +27,7 @@
 
 .exp-timeline {
   position: relative;
-  margin-top: 26px;
+  margin-top: 8px;
   display: grid;
   gap: 16px;
 }
