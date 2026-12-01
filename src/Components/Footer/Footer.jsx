@@ -1,100 +1,89 @@
 import {
-  FaFacebook,
-  FaFacebookSquare,
-  FaGit,
   FaGitSquare,
   FaHome,
-  FaInstagram,
   FaLinkedin,
   FaMailBulk,
   FaPhone,
 } from "react-icons/fa";
+import { Link } from "react-router-dom";
 import "./Footer.css";
 
 import React from "react";
-import { FaSquareInstagram } from "react-icons/fa6";
 
 const Footer = () => {
   return (
-    <div className="footer">
-      <div className="footer-container">
-        <div className="left">
-          <div className="location">
-            <FaHome size="20" style={{ color: "white", marginRight: "10px" }} />
-            <div class="address">
-              <h4>
-                <p>Noida,UP</p>
-                <p>India</p>
-              </h4>
-            </div>
+    <footer className="site-footer">
+      <div className="footer-shell">
+        <div className="footer-cta">
+          <div>
+            <span className="footer-eyebrow">HAVE A PROJECT IN MIND?</span>
+            <h2>Let&apos;s make it happen.</h2>
           </div>
-          <div className="phone">
-            <h4>
-              {" "}
-              <FaPhone
-                size="20"
-                style={{ color: "white", marginRight: "10px" }}
-              />{" "}
-              +91-6205721723
-            </h4>
-          </div>
-          <div className="email">
-            <h4>
-              {" "}
-              <FaMailBulk
-                size="20"
-                style={{ color: "white", marginRight: "10px" }}
-              />
-              saurbhkmishra@gmail.com
-            </h4>
-          </div>
+          <a className="footer-cta-link" href="mailto:saurbhkmishra@gmail.com">
+            Get in touch <span aria-hidden="true">↗</span>
+          </a>
         </div>
-        <div className="right">
-          <div className="details">
-            <h4>About the Portfolio</h4>
+
+        <div className="footer-main">
+          <div className="footer-brand">
+            <Link className="footer-wordmark" to="/" aria-label="Home">
+              <span className="footer-mark" aria-hidden="true">
+                S
+              </span>
+              <span>Saurabh Mishra</span>
+            </Link>
             <p>
-              This is a personal websites where we show all of the skills which
-              i learned and got from training or institute.
+              A personal portfolio showcasing my work, skills, and the things
+              I&apos;m passionate about building.
             </p>
           </div>
-          <div className="social-icons">
-            <a href="#" target="_blank">
-              <FaInstagram
-                size={20}
-                style={{ color: "white", cursor: "pointer" }}
-              />
-            </a>
-            <a href="https://www.linkedin.com/in/saurbh-mishra/">
-              {" "}
-              <FaLinkedin
-                size={20}
-                style={{
-                  color: "white",
-                  marginLeft: "20px",
-                  cursor: "pointer",
-                }}
-              />
-            </a>
 
-            <FaFacebookSquare
-              size={20}
-              style={{ color: "white", marginLeft: "20px", cursor: "pointer" }}
-            />
-            <a href="https://github.com/smkumarmishra">
-              <FaGitSquare
-                size={20}
-                style={{
-                  color: "white",
-                  marginLeft: "20px",
-                  cursor: "pointer",
-                }}
-              />
+          <div className="footer-contact">
+            <h3>Say hello</h3>
+            <a href="mailto:saurbhkmishra@gmail.com">
+              <FaMailBulk aria-hidden="true" />
+              <span>saurbhkmishra@gmail.com</span>
             </a>
+            <a href="tel:+916205721723">
+              <FaPhone aria-hidden="true" />
+              <span>+91 6205721723</span>
+            </a>
+            <p className="footer-location">
+              <FaHome aria-hidden="true" />
+              <span>Noida, India</span>
+            </p>
+          </div>
+
+          <div className="footer-social">
+            <h3>Find me online</h3>
+            <p>Let&apos;s connect and create something great.</p>
+            <div className="footer-social-links">
+              <a
+                href="https://www.linkedin.com/in/saurbh-mishra/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="LinkedIn profile"
+              >
+                <FaLinkedin aria-hidden="true" />
+              </a>
+              <a
+                href="https://github.com/smkumarmishra"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="GitHub profile"
+              >
+                <FaGitSquare aria-hidden="true" />
+              </a>
+            </div>
           </div>
         </div>
+
+        <div className="footer-bottom">
+          <span>© {new Date().getFullYear()} Saurabh Mishra</span>
+          <span>Designed with care <span aria-hidden="true">✦</span></span>
+        </div>
       </div>
-      {/* <center style={{ color: "white" }}>Project is underProcess </center> */}
-    </div>
+    </footer>
   );
 };
 

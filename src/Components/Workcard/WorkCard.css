@@ -55,7 +55,7 @@
 .pro-details p {
   padding-bottom: 1.3rem;
   font-size: 0.9rem;
-  font-family: cursive;
+  font-family: arial;
   text-align: justify;
 }
 .pro-details {
@@ -73,7 +73,6 @@
 }
 .pro-btn .btn {
   padding: 0.6rem 1rem;
- 
 }
 
 .project-carousel-controls {
