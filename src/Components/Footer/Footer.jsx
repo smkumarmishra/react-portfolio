@@ -7,6 +7,7 @@ import {
 } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import "./Footer.css";
+import skm2 from "../../assets/skm2.jpeg";
 
 import React from "react";
 
@@ -27,9 +28,7 @@ const Footer = () => {
         <div className="footer-main">
           <div className="footer-brand">
             <Link className="footer-wordmark" to="/" aria-label="Home">
-              <span className="footer-mark" aria-hidden="true">
-                S
-              </span>
+              <img className="footer-profile-image" src={skm2} alt="" />
               <span>Saurabh Mishra</span>
             </Link>
             <p>

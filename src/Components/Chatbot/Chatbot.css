@@ -166,4 +166,28 @@
   .chatbot-panel {
     width: calc(100vw - 32px);
   }
+
+  .chatbot-toggle {
+    display: grid;
+    width: 52px;
+    height: 52px;
+    place-items: center;
+    padding: 0;
+    border: 1px solid rgba(173, 194, 255, 0.4);
+    border-radius: 17px;
+    background: linear-gradient(140deg, #587df6, #6959dc);
+    color: #fff;
+    box-shadow:
+      0 10px 26px rgba(67, 87, 206, 0.38),
+      inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  }
+
+  .chatbot-toggle span {
+    display: none;
+  }
+
+  .chatbot-toggle:focus-visible {
+    outline: 2px solid #a9bcff;
+    outline-offset: 4px;
+  }
 }

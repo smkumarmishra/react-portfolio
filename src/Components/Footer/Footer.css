@@ -104,17 +104,14 @@
   font-weight: 600;
 }
 
-.footer-mark {
-  display: grid;
+.footer-profile-image {
+  display: block;
   width: 36px;
   height: 36px;
-  place-items: center;
   border: 1px solid rgba(165, 151, 255, 0.38);
   border-radius: 12px;
-  background: linear-gradient(145deg, rgba(158, 146, 255, 0.23), rgba(96, 220, 199, 0.13));
-  color: #d7ceff;
-  font-size: 1.05rem;
-  font-weight: 700;
+  object-fit: cover;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
 }
 
 .footer-brand > p,
