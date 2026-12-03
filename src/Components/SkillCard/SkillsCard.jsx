@@ -89,7 +89,14 @@ const SkillsCard = ({ embedded = false }) => {
   return (
     <>
       <section className="skills">
-        {/* <h2 className="heading-text">Skills</h2> */}
+        <header className="skills-heading">
+          <p className="skills-eyebrow">02 / MY TOOLKIT</p>
+          <h2 className="heading-text">Skills &amp; technologies</h2>
+          <p className="skills-intro">
+            A growing toolkit for designing, building, and bringing ideas to
+            life.
+          </p>
+        </header>
 
         <div
           className="skill-carousel"
