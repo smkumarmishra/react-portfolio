@@ -8,10 +8,10 @@ const Skills = ({ embedded = false }) => {
   return (
     <div>
       {!embedded && <Navbar />}
-      <HeroImg
+      {/* <HeroImg
         heading="Skills."
         paraText="Technologies and tools I use to build web applications."
-      />
+      /> */}
       <SkillsCard embedded={embedded} />
       {!embedded && <Footer />}
     </div>

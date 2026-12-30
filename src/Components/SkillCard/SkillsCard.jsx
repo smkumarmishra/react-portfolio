@@ -90,8 +90,8 @@ const SkillsCard = ({ embedded = false }) => {
     <>
       <section className="skills">
         <header className="skills-heading">
-          <p className="skills-eyebrow">02 / MY TOOLKIT</p>
-          <h2 className="heading-text">Skills &amp; technologies</h2>
+          <p className="skills-eyebrow">MY TOOLKIT</p>
+          <h2 className="heading-text">Skills &amp; Technologies</h2>
           <p className="skills-intro">
             A growing toolkit for designing, building, and bringing ideas to
             life.

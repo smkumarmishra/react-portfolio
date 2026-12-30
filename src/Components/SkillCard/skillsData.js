@@ -63,6 +63,14 @@ const skillsData = [
     desc: "Bootstrap is a front-end framework to build responsive websites easily. It was created by Mark Otto and Jacob Thornton at Twitter in 2011.",
     link: "https://www.w3schools.com/bootstrap/default.asp",
   },
+  {
+    id: 8,
+    iconClass: "fa-brands fa-ai fa-beat-fade fa-6x",
+    color: "#602af4",
+    title: "Gen-AI",
+    desc: "Artificial Intelligence is transforming the way we interact with technology. From machine learning to natural language processing, AI is revolutionizing industries and creating new possibilities.",
+    link: "https://www.w3schools.com/ai/default.asp",
+  },
 ];
 
 export default skillsData;
